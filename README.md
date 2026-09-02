@@ -1,10 +1,5 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img src="9.gif" width="100%" alt="Hello" />
-
-<br><br>
-
 <!-- Animated Coder -->
 <img src="8.gif" width="340" alt="Coder" />
 
@@ -93,5 +88,3 @@
 <br><br>
 
 <sub>Designed & engineered by Ali Ahmed Abd Elshafy</sub>
-
-</div><img width="1600" height="1200" alt="9" src="https://github.com/user-attachments/assets/a2f40236-4b80-464f-b7da-6c03361fe974" />
