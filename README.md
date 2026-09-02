@@ -1,12 +1,12 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="9.jpg" width="100%" alt="Hello" />
+<img src="9.gif" width="100%" alt="Hello" />
 
 <br><br>
 
 <!-- Animated Coder -->
-<img src="8.jpg" width="340" alt="Coder" />
+<img src="8.gif" width="340" alt="Coder" />
 
 # ⚡ Hi, I'm Ali Ahmed Abd Elshafy
 ### AI Engineering Student & Intern • RAG & Agentic Systems Builder
@@ -78,7 +78,7 @@
 
 <div align="center">
 
-<img src="10.jpg" width="80" alt="Collaboration" />
+<img src="10.png" width="80" alt="Collaboration" />
 
 <br><br>
 
