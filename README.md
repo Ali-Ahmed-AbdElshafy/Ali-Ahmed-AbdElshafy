@@ -1,90 +1,25 @@
-<div align="center">
+# Ali Ahmed Abd Elshafy
 
-<!-- Animated Coder -->
-<img src="8.gif" width="340" alt="Coder" />
+I am a second-year Artificial Intelligence student at Cairo National University and an AI Engineer Intern at Digital Hub. I build tools that answer questions from your own documents.
 
-# ⚡ Hi, I'm Ali Ahmed Abd Elshafy
-### AI Engineering Student & Intern • RAG & Agentic Systems Builder
+## What I've done
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&width=550&lines=Building+Production+RAG+Pipelines;AI+Engineer+Intern+%40+Digital+Hub;C%2B%2B+%7C+Python+%7C+LangChain+%7C+LangGraph;AI+Video+Production+%26+Generative+Media" alt="Typing SVG" />
-</a>
+- **[RAG API Assistant](https://github.com/Ali-Ahmed-AbdElshafy/1st_Project_Python)**: upload a PDF, Word or text file, ask a question, and get an answer taken only from that file. Built with Python, FastAPI, LangChain, FAISS, Azure OpenAI and Streamlit.
+- **[Portfolio website](https://ali-ahmed-abdelshafy.github.io/My-Portfolio/)**: my personal site, built with HTML, CSS and JavaScript. ([code](https://github.com/Ali-Ahmed-AbdElshafy/My-Portfolio))
+- **[mini-rag](https://github.com/Ali-Ahmed-AbdElshafy/mini-rag/tree/tut-004)**: a practice project for learning backend structure. So far it has a file upload API that checks file type and size.
+- **[AI music video](https://ali-ahmed-abdelshafy.github.io/My-Portfolio/#projects)**: a paid client project, from writing the prompts to the final edit.
 
-<br><br>
+## What I can do
 
-<img src="5.gif" width="100%" height="4" />
+- **AI:** document question answering (RAG), LangChain, FAISS vector search, prompt writing
+- **Backend:** Python, FastAPI, Pydantic
+- **Web and demos:** Streamlit, HTML, CSS, JavaScript
+- **Programming basics:** C++, algorithms and data structures
+- **Video:** Google Flow, Manus, Adobe Premiere Pro
+- **Tools:** Git and GitHub
 
-</div>
+## Contact
 
-### 🛠️ Languages & Tools I Use
-
-<div align="center">
-  <img src="3.gif" width="60" height="60" alt="Python" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="4.gif" width="60" height="60" alt="Git" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="1.gif" width="60" height="60" alt="VS Code" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="2.gif" width="60" height="60" alt="GitHub" />
-</div>
-
-<br>
-
-<div align="center">
-
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-
-</div>
-
-<div align="center">
-<img src="5.gif" width="100%" height="4" />
-</div>
-
-### 🚀 What I'm Focused On
-
-- 🧠 **AI & LLMs:** Building context-grounded RAG pipelines with **LangChain**, **LangGraph**, and **FAISS**.
-- ⚡ **Backend Systems:** Developing decoupled API architectures using **FastAPI** with interactive **Streamlit** dashboards.
-- 🎬 **AI Video Production:** End-to-end media production using **Google Flow**, **Manus**, and **Adobe Premiere Pro**.
-- 🎓 **Academics:** 2nd-Year AI Student at Faculty of Computers and AI (Cairo National University).
-
-<div align="center">
-<img src="5.gif" width="100%" height="4" />
-</div>
-
-### 📈 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ali-Ahmed-AbdElshafy&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Ali's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ali-Ahmed-AbdElshafy&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ali-Ahmed-AbdElshafy&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="96%" />
-</p>
-
-<div align="center">
-<img src="5.gif" width="100%" height="4" />
-</div>
-
-### 🤝 Let's Connect & Collaborate
-
-<div align="center">
-
-<img src="10.png" width="80" alt="Collaboration" />
-
-<br><br>
-
-<a href="https://linkedin.com/in/ali-shafy-b7439737b/" target="_blank">
-  <img src="7.gif" width="55" height="55" alt="LinkedIn" />
-</a>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="mailto:alishafy0@gmail.com">
-  <img src="6.png" width="55" height="55" alt="Email" />
-</a>
-
-<br><br>
-
-<sub>Designed & engineered by Ali Ahmed Abd Elshafy</sub>
+- Email: [alishafy0@gmail.com](mailto:alishafy0@gmail.com)
+- LinkedIn: [ali-shafy](https://www.linkedin.com/in/ali-shafy-b7439737b/)
+- Portfolio: [ali-ahmed-abdelshafy.github.io/My-Portfolio](https://ali-ahmed-abdelshafy.github.io/My-Portfolio/)
